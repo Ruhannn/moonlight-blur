@@ -325,6 +325,16 @@
             "font_style": null,
             "font_weight": null
           },
+          "tag.component.jsx": {
+            "color": "#FD8ACA",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.bracket.jsx": {
+            "color": "#78DBFF",
+            "font_style": null,
+            "font_weight": null
+          },
           "text.literal": {
             "color": "#AF9FFF",
             "font_style": null,
@@ -719,6 +729,16 @@
           },
           "tag": {
             "color": "#FF757F",
+            "font_style": null,
+            "font_weight": null
+          },
+          "tag.component.jsx": {
+            "color": "#FD8ACA",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.bracket.jsx": {
+            "color": "#78DBFF",
             "font_style": null,
             "font_weight": null
           },
@@ -1119,6 +1139,16 @@
             "font_style": null,
             "font_weight": null
           },
+          "tag.component.jsx": {
+            "color": "#FD8ACA",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.bracket.jsx": {
+            "color": "#78DBFF",
+            "font_style": null,
+            "font_weight": null
+          },
           "text.literal": {
             "color": "#AF9FFF",
             "font_style": null,
@@ -1513,6 +1543,16 @@
           },
           "tag": {
             "color": "#FF757F",
+            "font_style": null,
+            "font_weight": null
+          },
+          "tag.component.jsx": {
+            "color": "#FD8ACA",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.bracket.jsx": {
+            "color": "#78DBFF",
             "font_style": null,
             "font_weight": null
           },
@@ -1913,6 +1953,16 @@
             "font_style": null,
             "font_weight": null
           },
+          "tag.component.jsx": {
+            "color": "#FD8ACA",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.bracket.jsx": {
+            "color": "#78DBFF",
+            "font_style": null,
+            "font_weight": null
+          },
           "text.literal": {
             "color": "#AF9FFF",
             "font_style": null,
@@ -2307,6 +2357,16 @@
           },
           "tag": {
             "color": "#FF757F",
+            "font_style": null,
+            "font_weight": null
+          },
+          "tag.component.jsx": {
+            "color": "#FD8ACA",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.bracket.jsx": {
+            "color": "#78DBFF",
             "font_style": null,
             "font_weight": null
           },
