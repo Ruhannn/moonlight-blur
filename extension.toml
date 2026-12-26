@@ -1,0 +1,7 @@
+id = "moonlight-blur-theme"
+name = "Moonlight Blur"
+version = "1.0.0"
+schema_version = 1
+authors = ["Ruhan"]
+description = "Moonlight for Zed with three background opacity levels and optional italic syntax."
+repository = "https://github.com/Ruhannn/moonlight-blur"
